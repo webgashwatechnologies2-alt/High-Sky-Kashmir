@@ -2,14 +2,18 @@ import React, { useState } from 'react';
 import { packages } from '../data/packages';
 import { Send, MapPin, Calendar, Users, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
-import heroBg from '../assets/images/hro.jpg';
+import heroBg from '../assets/images/ksm2.jpg';
+
+import { useNavigate } from 'react-router-dom';
 
 const Hero = () => {
+    const navigate = useNavigate();
     const [formData, setFormData] = useState({
         name: '',
         email: '',
         phone: '',
-        persons: '1'
+        city: '',
+        destination: ''
     });
 
     const handleChange = (e) => {
@@ -24,19 +28,18 @@ const Hero = () => {
                 headers: {
                     'Content-Type': 'application/json',
                 },
-                body: JSON.stringify({ ...formData, formType: 'Hero Banner Form' }),
+                body: JSON.stringify({ ...formData, formType: 'Kashmir Landing Page Query' }),
             });
             const result = await response.json();
             if (result.status === 'success') {
-                alert('Thank you for your enquiry! Our team will contact you soon.');
+                navigate('/thanks.html');
                 setFormData({ name: '', email: '', phone: '', city: '', destination: '' });
             } else {
-                alert('Something went wrong. Please try calling us directly.');
+                alert(`Error: ${result.message}`);
             }
         } catch (error) {
             console.error('Submission error:', error);
-            // Even if PHP doesn't run locally, we show success if it's coded correctly
-            alert('Enquiry sent successfully! (Note: Local testing might not send actual email)');
+            alert(`Submission failed: ${error.message}. Please try again or contact us directly.`);
         }
     };
 

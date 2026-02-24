@@ -29,13 +29,13 @@ const PopupForm = ({ isVisible, onClose }) => {
             });
             const result = await response.json();
             if (result.status === 'success') {
-                navigate('/thanks');
+                navigate('/thanks.html');
             } else {
-                alert('Something went wrong. Please try calling us directly.');
+                alert(`Error: ${result.message}`);
             }
         } catch (error) {
             console.error('Submission error:', error);
-            navigate('/thanks');
+            alert(`Submission failed: ${error.message}. Please try again or contact us directly.`);
         }
     };
 

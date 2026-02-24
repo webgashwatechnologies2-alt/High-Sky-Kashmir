@@ -15,11 +15,11 @@ function ScrollToTop() {
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Kashmir">   {/* THIS LINE FIX */}
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/thanks" element={<Thanks />} />
+        <Route path="/thanks.html" element={<Thanks />} />
       </Routes>
     </Router>
   );

@@ -1,7 +1,7 @@
 import imgsrinagar from '../assets/images/Srinagar-Gulmarg.jpg';
 import imgsonmarg from '../assets/images/Sonamarg.jpg';
 import imgexpkashmir from '../assets/images/expkashmir.jpg';
-import imgGulmarg from '../assets/images/gmsk.jpg';
+import imgGulmarg from '../assets/images/gurezvalley.jpg';
 import imgdoodhpathri from '../assets/images/sn.jpg';
 import imgplgm from '../assets/images/plgm.jpg';
 import imgvshnodevi from '../assets/images/vashnodevi.jpg';
@@ -89,9 +89,9 @@ export const packages = [
   },
   {
     id: 4,
-    title: "Gulmarg Skiing Experience",
-    subtitle: "Skiing, Snowboarding & Gondola",
-    location: "Srinagar-Gulmarg-Pahalgam",
+    title: "Gurez Valley - Athwatoo (Via Kishanganga & Bandipore)",
+    subtitle: "Scenic Valley, River Views & Offbeat Himalayan Experience",
+    location: "Gurez Valley – Athwatoo",
     price: "₹45,000",
     oldPrice: "₹52,000",
     duration: "4 Days / 3 Nights",
@@ -152,7 +152,7 @@ export const packages = [
     image: imgplgm,
     description: "Discover scenic valleys, rivers, and traditional Kashmiri culture.",
     inclusions: [
-    "Welcome drink on arrival.",
+      "Welcome drink on arrival.",
       "Parking and Toll tax.",
       "Meet & greet on arrival.",
       "Breakfast and Dinner included.",
